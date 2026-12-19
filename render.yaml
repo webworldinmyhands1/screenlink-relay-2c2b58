@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: screenlink-relay
+    runtime: docker
+    plan: free
+    region: frankfurt
+    autoDeployTrigger: "off"
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: "8080"
+      - key: SCREENLINK_RELAY_KEY
+        sync: false
